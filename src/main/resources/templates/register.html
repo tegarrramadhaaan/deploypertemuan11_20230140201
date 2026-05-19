@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+
+<form th:action="@{/register}" th:object="${request}" method="post">
+
+    <input type="text"
+           th:field="*{nama}"
+           placeholder="Nama">
+
+    <input type="text"
+           th:field="*{alamat}"
+           placeholder="Alamat">
+
+    <input type="text"
+           th:field="*{username}"
+           placeholder="Username">
+
+    <input type="password"
+           th:field="*{password}"
+           placeholder="Password">
+
+    <button type="submit">
+        Register
+    </button>
+
+</form>
+
+<br>
+
+<p>Sudah punya akun?</p>
+
+<a th:href="@{/login}">
+    Login disini
+</a>
+
+</body>
+</html>
